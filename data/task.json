@@ -1,0 +1,29 @@
+[
+  {
+    "code_name": "CS2-01",
+    "subject": "Computer Science 2",
+    "assignment_name": "Project Proposal & Wireframe",
+    "description": "Submit Milestone 1 proposal and wireframe in the GitHub docs folder.",
+    "deadline": "2026-12-15",
+    "prioritization": "High",
+    "status": "Completed"
+  },
+  {
+    "code_name": "MATH-04",
+    "subject": "Mathematics",
+    "assignment_name": "Problem Set 3",
+    "description": "Answer items 1 to 10 on quadratic functions.",
+    "deadline": "2026-12-18",
+    "prioritization": "Low",
+    "status": "Unfinished"
+  },
+  {
+    "code_name": "SCI-02",
+    "subject": "Science",
+    "assignment_name": "Lab Report",
+    "description": "Write observations and conclusion for the chemistry experiment.",
+    "deadline": "2026-12-20",
+    "prioritization": "High",
+    "status": "Unfinished"
+  }
+]
