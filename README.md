@@ -1,22 +1,20 @@
-# Project_Template_ComputerScience2
+# TrackYourTasks
 
-# 📊 Data Insights Dashboard Project
+## Section and Group
+CS2Adelfa - Group 1
 
-This repository serves as a STARTER TEMPLATE for the Yearlong Programming Project.
+## Project Description
+TrackYourTasks is a Python-based task management tool designed to help students record, organize, prioritize, and monitor their school assignments and upcoming deadlines using a JSON dataset.
 
-## 📂 Repository Structure
-- `/data` → Contains sample JSON datasets you can choose from.
-- `/docs` → Place your project proposal and related documentation here.
-- `README.md` → Basic introduction to your project.
+## Key Features
+* Add new school assignments with a unique code name, subject, description, deadline, priority level, and completion status.
+* View all listed tasks along with upcoming deadline reminders.
+* Edit task details or update assignment status (Complete/Unfinished).
+* Delete tasks that are no longer needed.
+* Sort tasks by deadline or status and view summary counts of completed versus unfinished assignments.
 
-## Instructions:
-1. Choose a dataset from the `/data` folder (e.g., students.json, sales.json, movies.json, etc.).
-2. Write your Project Proposal using the provided template (`/docs/proposal_template.md`).
-3. Update this `README.md` to describe your project idea.
-4. Commit and push your changes to GitHub.
+## Repository Structure
+* `docs/` - Contains the project proposal (`Proposal.md`) and UI wireframe.
+* `data/` - Contains the JSON dataset (`task.json`) for storing assignment records.
 
-##  Getting Started
-- Fork or clone this repository.
-- Open the datasets in the `/data` folder to explore the contents.
-- Follow the proposal template to draft your plan.
 
