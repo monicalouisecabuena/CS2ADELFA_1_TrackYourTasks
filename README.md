@@ -4,7 +4,7 @@
 CS2Adelfa - Group 1
 
 ## Project Description
-TrackYourTasks is a Python-based task management tool designed to help students record, organize, prioritize, and monitor their school assignments and upcoming deadlines using a JSON dataset.
+TrackYourTasks is a python-based task management tool designed to help students record, organize, prioritize, and monitor their school assignments and upcoming deadlines using a JSON dataset.
 
 ## Key Features
 * Add new school assignments with a unique code name, subject, description, deadline, priority level, and completion status.
